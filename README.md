@@ -1,56 +1,33 @@
+ <div align="center">
 
-<div align="center">
-
-<!-- ETERNAL HEADER -->
-<h1>
-  <span style="color:#ffffff;">✦ E T E R N A L ✦</span>
-</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Building+things+with+purpose.;Exploring+code%2C+creativity+%26+technology.;Learning.+Building.+Evolving." alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ETERNAL&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20EXPLORE&descAlignY=60&descSize=17&animation=fadeIn&color=0:141E30,50:41295A,100:00B4DB" width="100%" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=3&section=header" width="85%" />
-
-<br/>
-
-### ﷽
-
-**ٱلْحَمْدُ لِلَّٰهِ**
-
-<br/>
+ٱلْحَمْدُ لِلَّٰهِ
 
 # Hey, I'm Eternal 👋
 
-*Developer • Learner • Tech Enthusiast*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Developer+%26+Technology+Enthusiast;Exploring+Full-Stack+Development;Android+%7C+Python+%7C+Open+Source;Learning+%E2%80%A2+Building+%E2%80%A2+Growing" />
 
-<br/>
+*Building my future, one commit at a time.*
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🌌 About Me
 
-```yaml
-name: Eternal
-username: Eternal0120
-currently_exploring:
-  - Full-Stack Development
-  - Android Development
-  - Python
-  - Open Source
-mindset: "Learn. Build. Improve."
-```
-
-- 🌱 Always learning something new.
-- 💻 Exploring development and open-source technologies.
-- ⚡ Interested in Android, Linux and software engineering.
-- 🤝 Open to learning, collaboration and new ideas.
+- 🚀 Exploring **Full-Stack Development**
+- 📱 Interested in **Android Development & Custom ROMs**
+- 🐍 Learning and building with **Python**
+- 🐧 Exploring **Linux, Open Source & Technology**
+- 💡 Curious about technology and how things work
+- 🌱 Learning something new every day
 
 ---
 
-## ⚙️ Tech Stack
+## ⚡ Tech Stack & Tools
 
 <div align="center">
 
@@ -64,44 +41,50 @@ mindset: "Learn. Build. Improve."
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Eternal0120&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=2CB67D&text_color=C9D1D9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Eternal0120&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eternal0120&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Eternal0120&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=2CB67D&currStreakLabel=9B8CFF" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Eternal0120&bg_color=0D1117&color=9B8CFF&line=2CB67D&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Eternal0120">
-  <img src="https://img.shields.io/badge/GitHub-Eternal0120-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://t.me/haazel_5">
-  <img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eternal0120&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB67D,100:00C2FF&height=110&section=footer" width="100%" />
+<img src="https://streak-stats.demolab.com?user=Eternal0120&theme=tokyonight&hide_border=true" />
 
-**Thanks for visiting! ✨**
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Eternal0120&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://t.me/haazel_5">
+<img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+<a href="https://github.com/Eternal0120">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4DB,50:41295A,100:141E30&height=120&section=footer" width="100%" />
+
+**✨ LEARNING • CREATING • EXPLORING ✨**
+
+*Building my future, one commit at a time.*
 
 </div>
