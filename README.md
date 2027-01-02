@@ -17,8 +17,8 @@
     <img src="./assets/alive/link-github.svg" width="286" alt="GitHub — EternaL0120"/>
   </a>
   &nbsp;
-  <a href="https://t.me/haazel_5">
-    <img src="./assets/alive/link-telegram.svg" width="286" alt="Telegram — @haazel_5"/>
+  <a href="https://t.me/EternaL0120">
+    <img src="./assets/alive/link-telegram.svg" width="286" alt="Telegram — @EternaL0120"/>
   </a>
 </p>
 
