@@ -67,8 +67,8 @@
       "orb": "#657d24"
     },
     {
-      "name": "badges",
-      "note": "Empty repository — no code or files pushed yet.",
+      "name": "CourseSplit",
+      "tagline": "A fun mini project — turn long YouTube videos into bite-sized daily lessons.",
       "accent": "#38bdf8",
       "orb": "#1b4b75"
     }

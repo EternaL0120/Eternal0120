@@ -34,8 +34,8 @@
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/EternaL0120/badges">
-        <img src="./assets/alive/project-2.svg" width="100%" alt="EternaL0120/badges"/>
+      <a href="https://github.com/EternaL0120/CourseSplit">
+        <img src="./assets/alive/project-2.svg" width="100%" alt="EternaL0120/CourseSplit"/>
       </a>
     </td>
   </tr>

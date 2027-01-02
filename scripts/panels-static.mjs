@@ -439,9 +439,11 @@ export function buildProjectCardSvg(profile, repo, meta = {}, index = 0) {
   const accent = meta.accent || (index % 2 === 0 ? t.accent : t.accentBlue);
   const orbColor = meta.orb || (index % 2 === 0 ? '#5c7224' : '#1b4973');
 
-  const descRaw = repo.description?.trim()
-    ? repo.description.trim()
-    : meta.note || (repo.isEmpty ? 'Empty repository — no code or files pushed yet.' : 'No description set on GitHub yet.');
+  const descRaw = meta.tagline?.trim()
+    ? meta.tagline.trim()
+    : repo.description?.trim()
+      ? repo.description.trim()
+      : meta.note || (repo.isEmpty ? 'Empty repository — no code or files pushed yet.' : 'No description set on GitHub yet.');
 
   const words = descRaw.split(/\s+/);
   const lines = [];

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" fill="none" role="img" aria-labelledby="city-title city-desc">
   <title id="city-title">ΞTΞRNAL🐥 — 3D Contribution City</title>
-  <desc id="city-desc">6 contributions across 5 active days in the last 12 months.</desc>
+  <desc id="city-desc">8 contributions across 4 active days in the last 12 months.</desc>
   <defs>
     <linearGradient id="city-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#050814"/>
@@ -38,8 +38,8 @@
 
       <!-- Header -->
       <text x="34" y="40" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#c8ff3c">~/year-in-code</text>
-      <text x="34" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-1">6</text>
-      <text x="34" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#94a3b8">contributions in the last 12 months · 5 active days · 1 issue</text>
+      <text x="34" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-1">8</text>
+      <text x="34" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#94a3b8">contributions in the last 12 months · 4 active days · 1 issue</text>
 
       <!-- Isometric city base slab -->
       <polygon points="128.0,192.0 560.0,414.0 496.0,448.0 64.0,230.0" fill="#050814" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
@@ -802,10 +802,16 @@
           <animate attributeName="fill" values="#141c33;#f86c4c;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="1.80s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="193.2,282.8 200.0,286.2 200.0,289.4 193.2,286.0" fill="#0c1222"/>
-        <polygon points="206.8,282.8 200.0,286.2 200.0,289.4 206.8,286.0" fill="#080c18"/>
-        <polygon points="200.0,279.4 206.8,282.8 200.0,286.2 193.2,282.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#fba92c;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="1.83s" repeatCount="indefinite"/>
+        <ellipse cx="200.0" cy="288.0" rx="10.8" ry="6.4" fill="#fba92c" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
+        <polygon points="193.2,257.9 200.0,261.3 200.0,289.4 193.2,286.0" fill="#e29828">
+          <animate attributeName="points" from="193.2,284.0 200.0,287.4 200.0,289.4 193.2,286.0" to="193.2,257.9 200.0,261.3 200.0,289.4 193.2,286.0" dur="0.9s" begin="0.35s" fill="freeze"/>
+        </polygon>
+        <polygon points="206.8,257.9 200.0,261.3 200.0,289.4 206.8,286.0" fill="#8d5f19">
+          <animate attributeName="points" from="206.8,284.0 200.0,287.4 200.0,289.4 206.8,286.0" to="206.8,257.9 200.0,261.3 200.0,289.4 206.8,286.0" dur="0.9s" begin="0.35s" fill="freeze"/>
+        </polygon>
+        <polygon points="200.0,254.5 206.8,257.9 200.0,261.3 193.2,257.9" fill="#ffcb35" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="200.0,280.6 206.8,284.0 200.0,287.4 193.2,284.0" to="200.0,254.5 206.8,257.9 200.0,261.3 193.2,257.9" dur="0.9s" begin="0.35s" fill="freeze"/>
+          <animate attributeName="fill" values="#ffcb35;#fef9c3;#ffcb35" keyTimes="0;0.5;1" dur="2.8s" begin="1.83s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="209.2,282.8 216.0,286.2 216.0,289.4 209.2,286.0" fill="#0c1222"/>
@@ -844,16 +850,10 @@
           <animate attributeName="fill" values="#141c33;#f75d52;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="1.89s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <ellipse cx="208.0" cy="292.0" rx="10.8" ry="6.4" fill="#fb9f33" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="201.2,252.4 208.0,255.8 208.0,293.4 201.2,290.0" fill="#e28f2e">
-          <animate attributeName="points" from="201.2,288.0 208.0,291.4 208.0,293.4 201.2,290.0" to="201.2,252.4 208.0,255.8 208.0,293.4 201.2,290.0" dur="0.9s" begin="0.36s" fill="freeze"/>
-        </polygon>
-        <polygon points="214.8,252.4 208.0,255.8 208.0,293.4 214.8,290.0" fill="#8d591d">
-          <animate attributeName="points" from="214.8,288.0 208.0,291.4 208.0,293.4 214.8,290.0" to="214.8,252.4 208.0,255.8 208.0,293.4 214.8,290.0" dur="0.9s" begin="0.36s" fill="freeze"/>
-        </polygon>
-        <polygon points="208.0,249.0 214.8,252.4 208.0,255.8 201.2,252.4" fill="#ffbf3d" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="208.0,284.6 214.8,288.0 208.0,291.4 201.2,288.0" to="208.0,249.0 214.8,252.4 208.0,255.8 201.2,252.4" dur="0.9s" begin="0.36s" fill="freeze"/>
-          <animate attributeName="fill" values="#ffbf3d;#fef9c3;#ffbf3d" keyTimes="0;0.5;1" dur="2.8s" begin="1.92s" repeatCount="indefinite"/>
+        <polygon points="201.2,286.8 208.0,290.2 208.0,293.4 201.2,290.0" fill="#0c1222"/>
+        <polygon points="214.8,286.8 208.0,290.2 208.0,293.4 214.8,290.0" fill="#080c18"/>
+        <polygon points="208.0,283.4 214.8,286.8 208.0,290.2 201.2,286.8" fill="#141c33" fill-opacity="0.88">
+          <animate attributeName="fill" values="#141c33;#fb9f33;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="1.92s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="217.2,286.8 224.0,290.2 224.0,293.4 217.2,290.0" fill="#0c1222"/>
@@ -1978,16 +1978,10 @@
           <animate attributeName="fill" values="#141c33;#5e6af2;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.31s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <ellipse cx="512.0" cy="396.0" rx="10.8" ry="6.4" fill="#576ff3" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="505.2,356.4 512.0,359.8 512.0,397.4 505.2,394.0" fill="#4e64db">
-          <animate attributeName="points" from="505.2,392.0 512.0,395.4 512.0,397.4 505.2,394.0" to="505.2,356.4 512.0,359.8 512.0,397.4 505.2,394.0" dur="0.9s" begin="0.55s" fill="freeze"/>
-        </polygon>
-        <polygon points="518.8,356.4 512.0,359.8 512.0,397.4 518.8,394.0" fill="#313e88">
-          <animate attributeName="points" from="518.8,392.0 512.0,395.4 512.0,397.4 518.8,394.0" to="518.8,356.4 512.0,359.8 512.0,397.4 518.8,394.0" dur="0.9s" begin="0.55s" fill="freeze"/>
-        </polygon>
-        <polygon points="512.0,353.0 518.8,356.4 512.0,359.8 505.2,356.4" fill="#6885ff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="512.0,388.6 518.8,392.0 512.0,395.4 505.2,392.0" to="512.0,353.0 518.8,356.4 512.0,359.8 505.2,356.4" dur="0.9s" begin="0.55s" fill="freeze"/>
-          <animate attributeName="fill" values="#6885ff;#fef9c3;#6885ff" keyTimes="0;0.5;1" dur="2.8s" begin="4.32s" repeatCount="indefinite"/>
+        <polygon points="505.2,390.8 512.0,394.2 512.0,397.4 505.2,394.0" fill="#0c1222"/>
+        <polygon points="518.8,390.8 512.0,394.2 512.0,397.4 518.8,394.0" fill="#080c18"/>
+        <polygon points="512.0,387.4 518.8,390.8 512.0,394.2 505.2,390.8" fill="#141c33" fill-opacity="0.88">
+          <animate attributeName="fill" values="#141c33;#576ff3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.32s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="417.2,394.8 424.0,398.2 424.0,401.4 417.2,398.0" fill="#0c1222"/>
@@ -2152,10 +2146,16 @@
           <animate attributeName="fill" values="#141c33;#427df5;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.67s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="537.2,406.8 544.0,410.2 544.0,413.4 537.2,410.0" fill="#0c1222"/>
-        <polygon points="550.8,406.8 544.0,410.2 544.0,413.4 550.8,410.0" fill="#080c18"/>
-        <polygon points="544.0,403.4 550.8,406.8 544.0,410.2 537.2,406.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.68s" repeatCount="indefinite"/>
+        <ellipse cx="544.0" cy="412.0" rx="10.8" ry="6.4" fill="#3b82f6" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
+        <polygon points="537.2,363.7 544.0,367.1 544.0,413.4 537.2,410.0" fill="#3575dd">
+          <animate attributeName="points" from="537.2,408.0 544.0,411.4 544.0,413.4 537.2,410.0" to="537.2,363.7 544.0,367.1 544.0,413.4 537.2,410.0" dur="0.9s" begin="0.60s" fill="freeze"/>
+        </polygon>
+        <polygon points="550.8,363.7 544.0,367.1 544.0,413.4 550.8,410.0" fill="#21498a">
+          <animate attributeName="points" from="550.8,408.0 544.0,411.4 544.0,413.4 550.8,410.0" to="550.8,363.7 544.0,367.1 544.0,413.4 550.8,410.0" dur="0.9s" begin="0.60s" fill="freeze"/>
+        </polygon>
+        <polygon points="544.0,360.3 550.8,363.7 544.0,367.1 537.2,363.7" fill="#479cff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="544.0,404.6 550.8,408.0 544.0,411.4 537.2,408.0" to="544.0,360.3 550.8,363.7 544.0,367.1 537.2,363.7" dur="0.9s" begin="0.60s" fill="freeze"/>
+          <animate attributeName="fill" values="#479cff;#fef9c3;#479cff" keyTimes="0;0.5;1" dur="2.8s" begin="4.68s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="449.2,410.8 456.0,414.2 456.0,417.4 449.2,414.0" fill="#0c1222"/>
@@ -2164,22 +2164,22 @@
           <animate attributeName="fill" values="#141c33;#5e6af2;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.71s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="465.2,410.8 472.0,414.2 472.0,417.4 465.2,414.0" fill="#0c1222"/>
-        <polygon points="478.8,410.8 472.0,414.2 472.0,417.4 478.8,414.0" fill="#080c18"/>
-        <polygon points="472.0,407.4 478.8,410.8 472.0,414.2 465.2,410.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#576ff3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.72s" repeatCount="indefinite"/>
+        <ellipse cx="472.0" cy="416.0" rx="10.8" ry="6.4" fill="#576ff3" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
+        <polygon points="465.2,352.0 472.0,355.4 472.0,417.4 465.2,414.0" fill="#4e64db">
+          <animate attributeName="points" from="465.2,412.0 472.0,415.4 472.0,417.4 465.2,414.0" to="465.2,352.0 472.0,355.4 472.0,417.4 465.2,414.0" dur="0.9s" begin="0.70s" fill="freeze"/>
+        </polygon>
+        <polygon points="478.8,352.0 472.0,355.4 472.0,417.4 478.8,414.0" fill="#313e88">
+          <animate attributeName="points" from="478.8,412.0 472.0,415.4 472.0,417.4 478.8,414.0" to="478.8,352.0 472.0,355.4 472.0,417.4 478.8,414.0" dur="0.9s" begin="0.70s" fill="freeze"/>
+        </polygon>
+        <polygon points="472.0,348.6 478.8,352.0 472.0,355.4 465.2,352.0" fill="#6885ff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="472.0,408.6 478.8,412.0 472.0,415.4 465.2,412.0" to="472.0,348.6 478.8,352.0 472.0,355.4 465.2,352.0" dur="0.9s" begin="0.70s" fill="freeze"/>
+          <animate attributeName="fill" values="#6885ff;#fef9c3;#6885ff" keyTimes="0;0.5;1" dur="2.8s" begin="4.72s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <ellipse cx="488.0" cy="416.0" rx="10.8" ry="6.4" fill="#5073f3" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="481.2,376.4 488.0,379.8 488.0,417.4 481.2,414.0" fill="#4868db">
-          <animate attributeName="points" from="481.2,412.0 488.0,415.4 488.0,417.4 481.2,414.0" to="481.2,376.4 488.0,379.8 488.0,417.4 481.2,414.0" dur="0.9s" begin="0.69s" fill="freeze"/>
-        </polygon>
-        <polygon points="494.8,376.4 488.0,379.8 488.0,417.4 494.8,414.0" fill="#2d4088">
-          <animate attributeName="points" from="494.8,412.0 488.0,415.4 488.0,417.4 494.8,414.0" to="494.8,376.4 488.0,379.8 488.0,417.4 494.8,414.0" dur="0.9s" begin="0.69s" fill="freeze"/>
-        </polygon>
-        <polygon points="488.0,373.0 494.8,376.4 488.0,379.8 481.2,376.4" fill="#608aff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="488.0,408.6 494.8,412.0 488.0,415.4 481.2,412.0" to="488.0,373.0 494.8,376.4 488.0,379.8 481.2,376.4" dur="0.9s" begin="0.69s" fill="freeze"/>
-          <animate attributeName="fill" values="#608aff;#fef9c3;#608aff" keyTimes="0;0.5;1" dur="2.8s" begin="4.73s" repeatCount="indefinite"/>
+        <polygon points="481.2,410.8 488.0,414.2 488.0,417.4 481.2,414.0" fill="#0c1222"/>
+        <polygon points="494.8,410.8 488.0,414.2 488.0,417.4 494.8,414.0" fill="#080c18"/>
+        <polygon points="488.0,407.4 494.8,410.8 488.0,414.2 481.2,410.8" fill="#141c33" fill-opacity="0.88">
+          <animate attributeName="fill" values="#141c33;#5073f3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.73s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="497.2,410.8 504.0,414.2 504.0,417.4 497.2,414.0" fill="#0c1222"/>
@@ -2194,28 +2194,16 @@
           <animate attributeName="fill" values="#141c33;#427df5;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.75s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="529.2,410.8 536.0,414.2 536.0,417.4 529.2,414.0" fill="#0c1222"/>
-        <polygon points="542.8,410.8 536.0,414.2 536.0,417.4 542.8,414.0" fill="#080c18"/>
-        <polygon points="536.0,407.4 542.8,410.8 536.0,414.2 529.2,410.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.76s" repeatCount="indefinite"/>
-        </polygon>
-      </g><g>
         <polygon points="457.2,414.8 464.0,418.2 464.0,421.4 457.2,418.0" fill="#0c1222"/>
         <polygon points="470.8,414.8 464.0,418.2 464.0,421.4 470.8,418.0" fill="#080c18"/>
         <polygon points="464.0,411.4 470.8,414.8 464.0,418.2 457.2,414.8" fill="#141c33" fill-opacity="0.88">
           <animate attributeName="fill" values="#141c33;#576ff3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.80s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <ellipse cx="480.0" cy="420.0" rx="10.8" ry="6.4" fill="#5073f3" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="473.2,356.0 480.0,359.4 480.0,421.4 473.2,418.0" fill="#4868db">
-          <animate attributeName="points" from="473.2,416.0 480.0,419.4 480.0,421.4 473.2,418.0" to="473.2,356.0 480.0,359.4 480.0,421.4 473.2,418.0" dur="0.9s" begin="0.72s" fill="freeze"/>
-        </polygon>
-        <polygon points="486.8,356.0 480.0,359.4 480.0,421.4 486.8,418.0" fill="#2d4088">
-          <animate attributeName="points" from="486.8,416.0 480.0,419.4 480.0,421.4 486.8,418.0" to="486.8,356.0 480.0,359.4 480.0,421.4 486.8,418.0" dur="0.9s" begin="0.72s" fill="freeze"/>
-        </polygon>
-        <polygon points="480.0,352.6 486.8,356.0 480.0,359.4 473.2,356.0" fill="#608aff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="480.0,412.6 486.8,416.0 480.0,419.4 473.2,416.0" to="480.0,352.6 486.8,356.0 480.0,359.4 473.2,356.0" dur="0.9s" begin="0.72s" fill="freeze"/>
-          <animate attributeName="fill" values="#608aff;#fef9c3;#608aff" keyTimes="0;0.5;1" dur="2.8s" begin="4.81s" repeatCount="indefinite"/>
+        <polygon points="473.2,414.8 480.0,418.2 480.0,421.4 473.2,418.0" fill="#0c1222"/>
+        <polygon points="486.8,414.8 480.0,418.2 480.0,421.4 486.8,418.0" fill="#080c18"/>
+        <polygon points="480.0,411.4 486.8,414.8 480.0,418.2 473.2,414.8" fill="#141c33" fill-opacity="0.88">
+          <animate attributeName="fill" values="#141c33;#5073f3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.81s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="489.2,414.8 496.0,418.2 496.0,421.4 489.2,418.0" fill="#0c1222"/>
@@ -2228,12 +2216,6 @@
         <polygon points="518.8,414.8 512.0,418.2 512.0,421.4 518.8,418.0" fill="#080c18"/>
         <polygon points="512.0,411.4 518.8,414.8 512.0,418.2 505.2,414.8" fill="#141c33" fill-opacity="0.88">
           <animate attributeName="fill" values="#141c33;#427df5;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.83s" repeatCount="indefinite"/>
-        </polygon>
-      </g><g>
-        <polygon points="521.2,414.8 528.0,418.2 528.0,421.4 521.2,418.0" fill="#0c1222"/>
-        <polygon points="534.8,414.8 528.0,418.2 528.0,421.4 534.8,418.0" fill="#080c18"/>
-        <polygon points="528.0,411.4 534.8,414.8 528.0,418.2 521.2,414.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.84s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="465.2,418.8 472.0,422.2 472.0,425.4 465.2,422.0" fill="#0c1222"/>
@@ -2254,12 +2236,6 @@
           <animate attributeName="fill" values="#141c33;#427df5;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.91s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="513.2,418.8 520.0,422.2 520.0,425.4 513.2,422.0" fill="#0c1222"/>
-        <polygon points="526.8,418.8 520.0,422.2 520.0,425.4 526.8,422.0" fill="#080c18"/>
-        <polygon points="520.0,415.4 526.8,418.8 520.0,422.2 513.2,418.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.92s" repeatCount="indefinite"/>
-        </polygon>
-      </g><g>
         <polygon points="473.2,422.8 480.0,426.2 480.0,429.4 473.2,426.0" fill="#0c1222"/>
         <polygon points="486.8,422.8 480.0,426.2 480.0,429.4 486.8,426.0" fill="#080c18"/>
         <polygon points="480.0,419.4 486.8,422.8 480.0,426.2 473.2,422.8" fill="#141c33" fill-opacity="0.88">
@@ -2272,51 +2248,33 @@
           <animate attributeName="fill" values="#141c33;#427df5;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.99s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="505.2,422.8 512.0,426.2 512.0,429.4 505.2,426.0" fill="#0c1222"/>
-        <polygon points="518.8,422.8 512.0,426.2 512.0,429.4 518.8,426.0" fill="#080c18"/>
-        <polygon points="512.0,419.4 518.8,422.8 512.0,426.2 505.2,422.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="5.00s" repeatCount="indefinite"/>
+        <ellipse cx="488.0" cy="432.0" rx="10.8" ry="6.4" fill="#427df5" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
+        <polygon points="481.2,383.7 488.0,387.1 488.0,433.4 481.2,430.0" fill="#3b71dd">
+          <animate attributeName="points" from="481.2,428.0 488.0,431.4 488.0,433.4 481.2,430.0" to="481.2,383.7 488.0,387.1 488.0,433.4 481.2,430.0" dur="0.9s" begin="0.77s" fill="freeze"/>
         </polygon>
-      </g><g>
-        <polygon points="481.2,426.8 488.0,430.2 488.0,433.4 481.2,430.0" fill="#0c1222"/>
-        <polygon points="494.8,426.8 488.0,430.2 488.0,433.4 494.8,430.0" fill="#080c18"/>
-        <polygon points="488.0,423.4 494.8,426.8 488.0,430.2 481.2,426.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#427df5;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="5.07s" repeatCount="indefinite"/>
+        <polygon points="494.8,383.7 488.0,387.1 488.0,433.4 494.8,430.0" fill="#254689">
+          <animate attributeName="points" from="494.8,428.0 488.0,431.4 488.0,433.4 494.8,430.0" to="494.8,383.7 488.0,387.1 488.0,433.4 494.8,430.0" dur="0.9s" begin="0.77s" fill="freeze"/>
         </polygon>
-      </g><g>
-        <polygon points="497.2,426.8 504.0,430.2 504.0,433.4 497.2,430.0" fill="#0c1222"/>
-        <polygon points="510.8,426.8 504.0,430.2 504.0,433.4 510.8,430.0" fill="#080c18"/>
-        <polygon points="504.0,423.4 510.8,426.8 504.0,430.2 497.2,426.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="5.08s" repeatCount="indefinite"/>
-        </polygon>
-      </g><g>
-        <ellipse cx="496.0" cy="436.0" rx="10.8" ry="6.4" fill="#3b82f6" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="489.2,396.4 496.0,399.8 496.0,437.4 489.2,434.0" fill="#3575dd">
-          <animate attributeName="points" from="489.2,432.0 496.0,435.4 496.0,437.4 489.2,434.0" to="489.2,396.4 496.0,399.8 496.0,437.4 489.2,434.0" dur="0.9s" begin="0.78s" fill="freeze"/>
-        </polygon>
-        <polygon points="502.8,396.4 496.0,399.8 496.0,437.4 502.8,434.0" fill="#21498a">
-          <animate attributeName="points" from="502.8,432.0 496.0,435.4 496.0,437.4 502.8,434.0" to="502.8,396.4 496.0,399.8 496.0,437.4 502.8,434.0" dur="0.9s" begin="0.78s" fill="freeze"/>
-        </polygon>
-        <polygon points="496.0,393.0 502.8,396.4 496.0,399.8 489.2,396.4" fill="#479cff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="496.0,428.6 502.8,432.0 496.0,435.4 489.2,432.0" to="496.0,393.0 502.8,396.4 496.0,399.8 489.2,396.4" dur="0.9s" begin="0.78s" fill="freeze"/>
-          <animate attributeName="fill" values="#479cff;#fef9c3;#479cff" keyTimes="0;0.5;1" dur="2.8s" begin="5.16s" repeatCount="indefinite"/>
+        <polygon points="488.0,380.3 494.8,383.7 488.0,387.1 481.2,383.7" fill="#4f96ff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="488.0,424.6 494.8,428.0 488.0,431.4 481.2,428.0" to="488.0,380.3 494.8,383.7 488.0,387.1 481.2,383.7" dur="0.9s" begin="0.77s" fill="freeze"/>
+          <animate attributeName="fill" values="#4f96ff;#fef9c3;#4f96ff" keyTimes="0;0.5;1" dur="2.8s" begin="5.07s" repeatCount="indefinite"/>
         </polygon>
       </g>
 
       <!-- Best day glowing callout -->
       
       <g>
-        <line x1="480.0" y1="352.6" x2="480.0" y2="250.0" stroke="#c8ff3c" stroke-width="1.2" stroke-opacity="0.72" stroke-dasharray="3 3"/>
-        <circle cx="480.0" cy="352.6" r="4" fill="#c8ff3c" opacity="0.35">
+        <line x1="472.0" y1="348.6" x2="472.0" y2="250.0" stroke="#c8ff3c" stroke-width="1.2" stroke-opacity="0.72" stroke-dasharray="3 3"/>
+        <circle cx="472.0" cy="348.6" r="4" fill="#c8ff3c" opacity="0.35">
           <animate attributeName="r" values="4;14;4" dur="2.4s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="0.85;0;0.85" dur="2.4s" repeatCount="indefinite"/>
         </circle>
-        <circle cx="480.0" cy="352.6" r="3.2" fill="#c8ff3c" filter="url(#city-soft-blur)"/>
-        <circle cx="480.0" cy="352.6" r="2.6" fill="#fef08a"/>
-        <g transform="translate(315.0, 206.0)">
+        <circle cx="472.0" cy="348.6" r="3.2" fill="#c8ff3c" filter="url(#city-soft-blur)"/>
+        <circle cx="472.0" cy="348.6" r="2.6" fill="#fef08a"/>
+        <g transform="translate(307.0, 206.0)">
           <rect width="174" height="44" rx="10" fill="#090c18" fill-opacity="0.95" stroke="#c8ff3c" stroke-opacity="0.52" stroke-width="1"/>
           <text x="12" y="18" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#c8ff3c">best day · 11 Dec 2026</text>
-          <text x="12" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">2 contributions</text>
+          <text x="12" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">3 contributions</text>
         </g>
       </g>
 
@@ -2325,7 +2283,7 @@
         <g transform="translate(636, 36)">
           <rect width="108" height="70" rx="12" fill="#0d1122" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
           <text x="13" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="9.8" fill="#94a3b8">commits</text>
-          <text x="13" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="23" font-weight="800" fill="#c8ff3c">3</text>
+          <text x="13" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="23" font-weight="800" fill="#c8ff3c">5</text>
           <text x="13" y="61" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.6" fill="#64748b">12 months</text>
         </g>
         <g transform="translate(754, 36)">
@@ -2366,14 +2324,24 @@
         <text x="846" y="320" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">by code size</text>
         
       <circle cx="688" cy="392" r="36" fill="none" stroke="#182036" stroke-width="11"/>
-      <circle cx="688" cy="392" r="36" fill="none" stroke="#f1e05a" stroke-width="11" stroke-dasharray="226.19 0.00" stroke-dashoffset="0.00" transform="rotate(-90 688 392)"/>
-      <text x="688" y="391" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="16" font-weight="800" fill="#f8fafc">1</text>
-      <text x="688" y="405" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748b">language</text>
+      <circle cx="688" cy="392" r="36" fill="none" stroke="#f1e05a" stroke-width="11" stroke-dasharray="223.93 2.26" stroke-dashoffset="0.00" transform="rotate(-90 688 392)"/><circle cx="688" cy="392" r="36" fill="none" stroke="#e34c26" stroke-width="11" stroke-dasharray="1.13 225.06" stroke-dashoffset="-223.93" transform="rotate(-90 688 392)"/><circle cx="688" cy="392" r="36" fill="none" stroke="#663399" stroke-width="11" stroke-dasharray="0.90 225.29" stroke-dashoffset="-225.06" transform="rotate(-90 688 392)"/>
+      <text x="688" y="391" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="16" font-weight="800" fill="#f8fafc">3</text>
+      <text x="688" y="405" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748b">languages</text>
       
           <g transform="translate(744, 360)">
             <circle cx="4" cy="-3" r="3.4" fill="#f1e05a"/>
             <text x="13" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="10.5" fill="#cbd5e1">JavaScript</text>
-            <text x="122" y="0" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8">100.0%</text>
+            <text x="122" y="0" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8">99.0%</text>
+          </g>
+          <g transform="translate(744, 377)">
+            <circle cx="4" cy="-3" r="3.4" fill="#e34c26"/>
+            <text x="13" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="10.5" fill="#cbd5e1">HTML</text>
+            <text x="122" y="0" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8">0.5%</text>
+          </g>
+          <g transform="translate(744, 394)">
+            <circle cx="4" cy="-3" r="3.4" fill="#663399"/>
+            <text x="13" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="10.5" fill="#cbd5e1">CSS</text>
+            <text x="122" y="0" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8">0.4%</text>
           </g>
     
       </g>
