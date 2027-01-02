@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" fill="none" role="img" aria-labelledby="sl-title sl-desc">
+  <title id="sl-title">ΞTΞRNAL🐥 — Social Links</title>
+  <desc id="sl-desc">GitHub: https://github.com/EternaL0120, Telegram: https://t.me/haazel_5</desc>
+  <defs></defs>
+  <style></style>
+  
+        <g transform="translate(155, 14)">
+          <rect width="286" height="68" rx="12" fill="#090e20" stroke="#334155" stroke-opacity="0.65" stroke-width="1.1"/>
+          <rect x="14" y="15" width="38" height="38" rx="10" fill="#1a2236"/>
+          <g transform="translate(23, 24)">
+            <path fill="#f8fafc" fill-rule="evenodd" clip-rule="evenodd" d="M10 1.6a8.4 8.4 0 0 0-2.66 16.37c.42.08.57-.18.57-.4v-1.4c-2.34.5-2.83-1.13-2.83-1.13-.38-.97-.93-1.23-.93-1.23-.76-.52.06-.51.06-.51.84.06 1.28.86 1.28.86.75 1.28 1.96.91 2.44.7.08-.54.29-.91.53-1.12-1.87-.21-3.83-.93-3.83-4.15 0-.92.33-1.67.86-2.26-.09-.21-.37-1.07.08-2.22 0 0 .7-.23 2.31.86a8.02 8.02 0 0 1 4.2 0c1.6-1.09 2.31-.86 2.31-.86.45 1.15.17 2.01.08 2.22.54.59.86 1.34.86 2.26 0 3.23-1.97 3.94-3.84 4.14.3.26.57.77.57 1.56v2.31c0 .22.15.49.58.4A8.4 8.4 0 0 0 10 1.6Z"/>
+          </g>
+          <text x="64" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="11.5" fill="#94a3b8">GitHub</text>
+          <text x="64" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">EternaL0120</text>
+          <text x="268" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#c8ff3c">-&gt;</text>
+        </g>
+        <g transform="translate(459, 14)">
+          <rect width="286" height="68" rx="12" fill="#090e20" stroke="#334155" stroke-opacity="0.65" stroke-width="1.1"/>
+          <rect x="14" y="15" width="38" height="38" rx="10" fill="#1c4a6b"/>
+          <g transform="translate(23, 24)">
+            <path fill="#38bdf8" d="M17.47 3.44c.24-.1.5-.02.63.16.12.16.14.38.07.58l-2.65 12.19c-.09.42-.38.75-.77.82-.32.06-.66-.04-.91-.24l-3.6-2.84-1.84 1.77c-.2.2-.48.27-.75.2a.72.72 0 0 1-.52-.53l-.78-3.03 6.72-6.11c.15-.13.1-.35-.08-.42-.14-.06-.3-.02-.41.07L6.7 11.4 3.41 10.3a.58.58 0 0 1-.06-1.08l14.12-5.78Z"/>
+          </g>
+          <text x="64" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="11.5" fill="#94a3b8">Telegram</text>
+          <text x="64" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">@haazel_5</text>
+          <text x="268" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#38bdf8">-&gt;</text>
+        </g>
+</svg>

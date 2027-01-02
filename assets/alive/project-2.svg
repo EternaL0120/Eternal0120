@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="152" viewBox="0 0 442 152" fill="none" role="img" aria-labelledby="p2-title p2-desc">
+  <title id="p2-title">EternaL0120/badges</title>
+  <desc id="p2-desc">Empty repository — no code or files pushed yet.</desc>
+  <defs>
+    <linearGradient id="p2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090e20"/>
+      <stop offset="100%" stop-color="#111b35"/>
+    </linearGradient>
+    <linearGradient id="p2-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="p2-clip">
+      <rect x="0.75" y="0.75" width="440.5" height="150.5" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .p2-light { animation: p2Run 5.2s ease-in-out 1.9s infinite; }
+    @keyframes p2Run {
+      0% { transform: translateX(-180px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(482px); opacity: 0; }
+    }
+  </style>
+  
+    <g clip-path="url(#p2-clip)">
+      <rect width="442" height="152" fill="url(#p2-bg)"/>
+      <!-- Signature large muted orb clipped in top-right (PDF page 5!) -->
+      <circle cx="398" cy="24" r="78" fill="#1b4b75" fill-opacity="0.32"/>
+
+      <!-- Animated top edge light sweep -->
+      <rect class="p2-light" x="0" y="0" width="160" height="2.4" rx="1.2" fill="url(#p2-sweep)"/>
+
+      <!-- Repo title & subtle star/empty label -->
+      <text x="24" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="22" font-weight="800" fill="#f8fafc" letter-spacing="-0.2">badges</text>
+      <text x="418" y="39" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748b">EMPTY</text>
+
+      <!-- Description -->
+      <text x="24" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="13.8" fill="#cbd5e1">Empty repository — no code or files pushed</text>
+      <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="13.8" fill="#cbd5e1">yet.</text>
+
+      <!-- Bottom metadata row -->
+      <circle cx="30" cy="126" r="4.5" fill="#64748b"/>
+      <text x="42" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="12.5" font-weight="500" fill="#cbd5e1">Empty repo</text>
+      <text x="418" y="130" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">open repo -&gt;</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="440.5" height="150.5" rx="14" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  
+</svg>

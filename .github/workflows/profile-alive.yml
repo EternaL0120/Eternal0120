@@ -1,0 +1,47 @@
+name: Update Profile Alive
+
+on:
+  schedule:
+    # Daily at 00:30 UTC (06:00 AM IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-alive
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch real GitHub contribution data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/fetch-data.mjs
+
+      - name: Regenerate dynamic SVGs (city & fish tank)
+        run: node scripts/generate-panels.mjs --dynamic-only
+
+      - name: Commit updated assets only if changed
+        run: |
+          if git diff --quiet assets/alive/city.svg assets/alive/fish-tank.svg; then
+            echo "No changes in dynamic SVGs. Skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/alive/city.svg assets/alive/fish-tank.svg
+          git commit -m "chore: update profile city & fish tank [skip ci]"
+          git push

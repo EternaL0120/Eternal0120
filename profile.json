@@ -1,0 +1,109 @@
+{
+  "username": "EternaL0120",
+  "displayName": "ΞTΞRNAL🐥",
+  "terminalPrompt": "whoami",
+  "handle": "@EternaL0120",
+  "status": "always learning",
+  "roles": [
+    "Full-Stack Explorer",
+    "Android",
+    "Python",
+    "Open Source"
+  ],
+  "bio": "ٱلْحَمْدُ لِلَّٰهِ | Developer exploring Full-Stack, Android, Python & Open Source.",
+  "aboutParagraphs": [
+    "Developer exploring software engineering, full-stack web development, Android, and Python.",
+    "Currently strengthening fundamentals and learning how modern systems and open-source projects are built.",
+    "ٱلْحَمْدُ لِلَّٰهِ — turning curiosity and ideas into practical projects, one line at a time."
+  ],
+  "aboutRightNow": "exploring Full-Stack, Android, Python & Open Source.",
+  "aboutHeadlines": [
+    "Exploring Full-Stack Development.",
+    "Building practical tools with Python.",
+    "Exploring Android & modern systems.",
+    "Learning & building in open source."
+  ],
+  "theme": {
+    "bgStart": "#070b1a",
+    "bgMid": "#0b1126",
+    "bgEnd": "#0a1628",
+    "panelBg": "#080d1e",
+    "panelBorder": "#1e2a47",
+    "accent": "#c8ff3c",
+    "accentDim": "#9ad122",
+    "accentCyan": "#22d3ee",
+    "accentBlue": "#38bdf8",
+    "accentPurple": "#7c3aed",
+    "accentSoft": "#a855f7",
+    "accentCoral": "#ff7a59",
+    "textPrimary": "#f8fafc",
+    "textSecondary": "#cbd5e1",
+    "textMuted": "#6e7a94",
+    "success": "#34d399"
+  },
+  "toolkit": [
+    { "id": "c", "name": "C" },
+    { "id": "cpp", "name": "C++" },
+    { "id": "python", "name": "Python" },
+    { "id": "java", "name": "Java" },
+    { "id": "js", "name": "JavaScript" },
+    { "id": "html", "name": "HTML" },
+    { "id": "css", "name": "CSS" },
+    { "id": "react", "name": "React" },
+    { "id": "nodejs", "name": "Node.js" },
+    { "id": "express", "name": "Express" },
+    { "id": "mongodb", "name": "MongoDB" },
+    { "id": "git", "name": "Git" },
+    { "id": "github", "name": "GitHub" },
+    { "id": "vscode", "name": "VS Code" },
+    { "id": "linux", "name": "Linux" },
+    { "id": "bash", "name": "Bash" }
+  ],
+  "featuredRepos": [
+    {
+      "name": "Eternal0120",
+      "note": "Profile README repository with animated SVG panels and daily automation.",
+      "accent": "#c8ff3c",
+      "orb": "#657d24"
+    },
+    {
+      "name": "badges",
+      "note": "Empty repository — no code or files pushed yet.",
+      "accent": "#38bdf8",
+      "orb": "#1b4b75"
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "platform": "GitHub",
+      "label": "EternaL0120",
+      "url": "https://github.com/EternaL0120",
+      "icon": "github",
+      "color": "#c8ff3c",
+      "badgeBg": "#1a2236",
+      "badgeIcon": "#f8fafc"
+    },
+    {
+      "id": "telegram",
+      "platform": "Telegram",
+      "label": "@haazel_5",
+      "url": "https://t.me/haazel_5",
+      "icon": "telegram",
+      "color": "#38bdf8",
+      "badgeBg": "#1c4a6b",
+      "badgeIcon": "#38bdf8"
+    }
+  ],
+  "animation": {
+    "fishSpeedSeconds": 34,
+    "cityWaveSeconds": 6.5,
+    "shimmerSeconds": 5.5
+  },
+  "preserveExisting": {
+    "snakeWorkflow": ".github/workflows/snake.yml",
+    "snakeDarkUrl": "https://raw.githubusercontent.com/EternaL0120/EternaL0120/output/github-snake-dark.svg",
+    "animeGif": "./assets/images/eternal-anime-philosophy.gif",
+    "logo": "./assets/icons/eternal-logo.svg"
+  }
+}

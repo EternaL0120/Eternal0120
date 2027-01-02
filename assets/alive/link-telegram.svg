@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="68" viewBox="0 0 286 68" fill="none" role="img" aria-labelledby="lk2-title lk2-desc">
+  <title id="lk2-title">Telegram — @haazel_5</title>
+  <desc id="lk2-desc">https://t.me/haazel_5</desc>
+  <defs>
+    <linearGradient id="lk2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090e20"/>
+      <stop offset="100%" stop-color="#0d152c"/>
+    </linearGradient>
+    <radialGradient id="lk2-glow" cx="0.14" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lk2-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lk2-clip">
+      <rect x="0.75" y="0.75" width="284.5" height="66.5" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .lk2-arrow { animation: lk2Nudge 2.4s ease-in-out 0.4s infinite; }
+    @keyframes lk2Nudge { 0%, 100% { transform: translateX(0); opacity: 0.78; } 50% { transform: translateX(3.5px); opacity: 1; } }
+    .lk2-sweep { animation: lk2Sweep 6s ease-in-out 1.4s infinite; }
+    @keyframes lk2Sweep { 0% { transform: translateX(-140px); opacity: 0; } 20% { opacity: 0.85; } 80% { opacity: 0.85; } 100% { transform: translateX(306px); opacity: 0; } }
+  </style>
+  
+    <g clip-path="url(#lk2-clip)">
+      <rect width="286" height="68" fill="url(#lk2-bg)"/>
+      <rect width="286" height="68" fill="url(#lk2-glow)"/>
+      <rect class="lk2-sweep" x="0" y="0" width="90" height="1.8" fill="url(#lk2-sweep)"/>
+
+      <!-- Rounded square icon badge -->
+      <rect x="14" y="15" width="38" height="38" rx="10" fill="#1c4a6b" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
+      <g transform="translate(23, 24)">
+        <path fill="#38bdf8" d="M17.47 3.44c.24-.1.5-.02.63.16.12.16.14.38.07.58l-2.65 12.19c-.09.42-.38.75-.77.82-.32.06-.66-.04-.91-.24l-3.6-2.84-1.84 1.77c-.2.2-.48.27-.75.2a.72.72 0 0 1-.52-.53l-.78-3.03 6.72-6.11c.15-.13.1-.35-.08-.42-.14-.06-.3-.02-.41.07L6.7 11.4 3.41 10.3a.58.58 0 0 1-.06-1.08l14.12-5.78Z"/>
+      </g>
+
+      <!-- Labels -->
+      <text x="64" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="11.5" font-weight="500" fill="#94a3b8">Telegram</text>
+      <text x="64" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">@haazel_5</text>
+
+      <!-- Right arrow -->
+      <text class="lk2-arrow" x="268" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#38bdf8">-&gt;</text>
+    </g>
+    <rect x="0.75" y="0.75" width="284.5" height="66.5" rx="12" stroke="#334155" stroke-opacity="0.65" stroke-width="1.2"/>
+  
+</svg>
