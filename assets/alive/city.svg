@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" fill="none" role="img" aria-labelledby="city-title city-desc">
   <title id="city-title">ΞTΞRNAL🐥 — 3D Contribution City</title>
-  <desc id="city-desc">5 contributions across 3 active days in the last 12 months.</desc>
+  <desc id="city-desc">6 contributions across 5 active days in the last 12 months.</desc>
   <defs>
     <linearGradient id="city-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#050814"/>
@@ -38,8 +38,8 @@
 
       <!-- Header -->
       <text x="34" y="40" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#c8ff3c">~/year-in-code</text>
-      <text x="34" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-1">5</text>
-      <text x="34" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#94a3b8">contributions in the last 12 months · 3 active days · 1 issue</text>
+      <text x="34" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-1">6</text>
+      <text x="34" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#94a3b8">contributions in the last 12 months · 5 active days · 1 issue</text>
 
       <!-- Isometric city base slab -->
       <polygon points="128.0,192.0 560.0,414.0 496.0,448.0 64.0,230.0" fill="#050814" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
@@ -845,14 +845,14 @@
         </polygon>
       </g><g>
         <ellipse cx="208.0" cy="292.0" rx="10.8" ry="6.4" fill="#fb9f33" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="201.2,261.9 208.0,265.3 208.0,293.4 201.2,290.0" fill="#e28f2e">
-          <animate attributeName="points" from="201.2,288.0 208.0,291.4 208.0,293.4 201.2,290.0" to="201.2,261.9 208.0,265.3 208.0,293.4 201.2,290.0" dur="0.9s" begin="0.36s" fill="freeze"/>
+        <polygon points="201.2,252.4 208.0,255.8 208.0,293.4 201.2,290.0" fill="#e28f2e">
+          <animate attributeName="points" from="201.2,288.0 208.0,291.4 208.0,293.4 201.2,290.0" to="201.2,252.4 208.0,255.8 208.0,293.4 201.2,290.0" dur="0.9s" begin="0.36s" fill="freeze"/>
         </polygon>
-        <polygon points="214.8,261.9 208.0,265.3 208.0,293.4 214.8,290.0" fill="#8d591d">
-          <animate attributeName="points" from="214.8,288.0 208.0,291.4 208.0,293.4 214.8,290.0" to="214.8,261.9 208.0,265.3 208.0,293.4 214.8,290.0" dur="0.9s" begin="0.36s" fill="freeze"/>
+        <polygon points="214.8,252.4 208.0,255.8 208.0,293.4 214.8,290.0" fill="#8d591d">
+          <animate attributeName="points" from="214.8,288.0 208.0,291.4 208.0,293.4 214.8,290.0" to="214.8,252.4 208.0,255.8 208.0,293.4 214.8,290.0" dur="0.9s" begin="0.36s" fill="freeze"/>
         </polygon>
-        <polygon points="208.0,258.5 214.8,261.9 208.0,265.3 201.2,261.9" fill="#ffbf3d" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="208.0,284.6 214.8,288.0 208.0,291.4 201.2,288.0" to="208.0,258.5 214.8,261.9 208.0,265.3 201.2,261.9" dur="0.9s" begin="0.36s" fill="freeze"/>
+        <polygon points="208.0,249.0 214.8,252.4 208.0,255.8 201.2,252.4" fill="#ffbf3d" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="208.0,284.6 214.8,288.0 208.0,291.4 201.2,288.0" to="208.0,249.0 214.8,252.4 208.0,255.8 201.2,252.4" dur="0.9s" begin="0.36s" fill="freeze"/>
           <animate attributeName="fill" values="#ffbf3d;#fef9c3;#ffbf3d" keyTimes="0;0.5;1" dur="2.8s" begin="1.92s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
@@ -1979,14 +1979,14 @@
         </polygon>
       </g><g>
         <ellipse cx="512.0" cy="396.0" rx="10.8" ry="6.4" fill="#576ff3" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
-        <polygon points="505.2,365.9 512.0,369.3 512.0,397.4 505.2,394.0" fill="#4e64db">
-          <animate attributeName="points" from="505.2,392.0 512.0,395.4 512.0,397.4 505.2,394.0" to="505.2,365.9 512.0,369.3 512.0,397.4 505.2,394.0" dur="0.9s" begin="0.55s" fill="freeze"/>
+        <polygon points="505.2,356.4 512.0,359.8 512.0,397.4 505.2,394.0" fill="#4e64db">
+          <animate attributeName="points" from="505.2,392.0 512.0,395.4 512.0,397.4 505.2,394.0" to="505.2,356.4 512.0,359.8 512.0,397.4 505.2,394.0" dur="0.9s" begin="0.55s" fill="freeze"/>
         </polygon>
-        <polygon points="518.8,365.9 512.0,369.3 512.0,397.4 518.8,394.0" fill="#313e88">
-          <animate attributeName="points" from="518.8,392.0 512.0,395.4 512.0,397.4 518.8,394.0" to="518.8,365.9 512.0,369.3 512.0,397.4 518.8,394.0" dur="0.9s" begin="0.55s" fill="freeze"/>
+        <polygon points="518.8,356.4 512.0,359.8 512.0,397.4 518.8,394.0" fill="#313e88">
+          <animate attributeName="points" from="518.8,392.0 512.0,395.4 512.0,397.4 518.8,394.0" to="518.8,356.4 512.0,359.8 512.0,397.4 518.8,394.0" dur="0.9s" begin="0.55s" fill="freeze"/>
         </polygon>
-        <polygon points="512.0,362.5 518.8,365.9 512.0,369.3 505.2,365.9" fill="#6885ff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
-          <animate attributeName="points" from="512.0,388.6 518.8,392.0 512.0,395.4 505.2,392.0" to="512.0,362.5 518.8,365.9 512.0,369.3 505.2,365.9" dur="0.9s" begin="0.55s" fill="freeze"/>
+        <polygon points="512.0,353.0 518.8,356.4 512.0,359.8 505.2,356.4" fill="#6885ff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="512.0,388.6 518.8,392.0 512.0,395.4 505.2,392.0" to="512.0,353.0 518.8,356.4 512.0,359.8 505.2,356.4" dur="0.9s" begin="0.55s" fill="freeze"/>
           <animate attributeName="fill" values="#6885ff;#fef9c3;#6885ff" keyTimes="0;0.5;1" dur="2.8s" begin="4.32s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
@@ -2170,10 +2170,16 @@
           <animate attributeName="fill" values="#141c33;#576ff3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.72s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="481.2,410.8 488.0,414.2 488.0,417.4 481.2,414.0" fill="#0c1222"/>
-        <polygon points="494.8,410.8 488.0,414.2 488.0,417.4 494.8,414.0" fill="#080c18"/>
-        <polygon points="488.0,407.4 494.8,410.8 488.0,414.2 481.2,410.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#5073f3;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="4.73s" repeatCount="indefinite"/>
+        <ellipse cx="488.0" cy="416.0" rx="10.8" ry="6.4" fill="#5073f3" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
+        <polygon points="481.2,376.4 488.0,379.8 488.0,417.4 481.2,414.0" fill="#4868db">
+          <animate attributeName="points" from="481.2,412.0 488.0,415.4 488.0,417.4 481.2,414.0" to="481.2,376.4 488.0,379.8 488.0,417.4 481.2,414.0" dur="0.9s" begin="0.69s" fill="freeze"/>
+        </polygon>
+        <polygon points="494.8,376.4 488.0,379.8 488.0,417.4 494.8,414.0" fill="#2d4088">
+          <animate attributeName="points" from="494.8,412.0 488.0,415.4 488.0,417.4 494.8,414.0" to="494.8,376.4 488.0,379.8 488.0,417.4 494.8,414.0" dur="0.9s" begin="0.69s" fill="freeze"/>
+        </polygon>
+        <polygon points="488.0,373.0 494.8,376.4 488.0,379.8 481.2,376.4" fill="#608aff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="488.0,408.6 494.8,412.0 488.0,415.4 481.2,412.0" to="488.0,373.0 494.8,376.4 488.0,379.8 481.2,376.4" dur="0.9s" begin="0.69s" fill="freeze"/>
+          <animate attributeName="fill" values="#608aff;#fef9c3;#608aff" keyTimes="0;0.5;1" dur="2.8s" begin="4.73s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
         <polygon points="497.2,410.8 504.0,414.2 504.0,417.4 497.2,414.0" fill="#0c1222"/>
@@ -2284,10 +2290,16 @@
           <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="5.08s" repeatCount="indefinite"/>
         </polygon>
       </g><g>
-        <polygon points="489.2,430.8 496.0,434.2 496.0,437.4 489.2,434.0" fill="#0c1222"/>
-        <polygon points="502.8,430.8 496.0,434.2 496.0,437.4 502.8,434.0" fill="#080c18"/>
-        <polygon points="496.0,427.4 502.8,430.8 496.0,434.2 489.2,430.8" fill="#141c33" fill-opacity="0.88">
-          <animate attributeName="fill" values="#141c33;#3b82f6;#141c33;#141c33" keyTimes="0;0.08;0.22;1" dur="6.5s" begin="5.16s" repeatCount="indefinite"/>
+        <ellipse cx="496.0" cy="436.0" rx="10.8" ry="6.4" fill="#3b82f6" fill-opacity="0.26" filter="url(#city-soft-blur)"/>
+        <polygon points="489.2,396.4 496.0,399.8 496.0,437.4 489.2,434.0" fill="#3575dd">
+          <animate attributeName="points" from="489.2,432.0 496.0,435.4 496.0,437.4 489.2,434.0" to="489.2,396.4 496.0,399.8 496.0,437.4 489.2,434.0" dur="0.9s" begin="0.78s" fill="freeze"/>
+        </polygon>
+        <polygon points="502.8,396.4 496.0,399.8 496.0,437.4 502.8,434.0" fill="#21498a">
+          <animate attributeName="points" from="502.8,432.0 496.0,435.4 496.0,437.4 502.8,434.0" to="502.8,396.4 496.0,399.8 496.0,437.4 502.8,434.0" dur="0.9s" begin="0.78s" fill="freeze"/>
+        </polygon>
+        <polygon points="496.0,393.0 502.8,396.4 496.0,399.8 489.2,396.4" fill="#479cff" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4">
+          <animate attributeName="points" from="496.0,428.6 502.8,432.0 496.0,435.4 489.2,432.0" to="496.0,393.0 502.8,396.4 496.0,399.8 489.2,396.4" dur="0.9s" begin="0.78s" fill="freeze"/>
+          <animate attributeName="fill" values="#479cff;#fef9c3;#479cff" keyTimes="0;0.5;1" dur="2.8s" begin="5.16s" repeatCount="indefinite"/>
         </polygon>
       </g>
 
@@ -2304,7 +2316,7 @@
         <g transform="translate(315.0, 206.0)">
           <rect width="174" height="44" rx="10" fill="#090c18" fill-opacity="0.95" stroke="#c8ff3c" stroke-opacity="0.52" stroke-width="1"/>
           <text x="12" y="18" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#c8ff3c">best day · 11 Dec 2026</text>
-          <text x="12" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">3 contributions</text>
+          <text x="12" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="12.5" font-weight="800" fill="#f8fafc">2 contributions</text>
         </g>
       </g>
 
@@ -2313,7 +2325,7 @@
         <g transform="translate(636, 36)">
           <rect width="108" height="70" rx="12" fill="#0d1122" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
           <text x="13" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="9.8" fill="#94a3b8">commits</text>
-          <text x="13" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="23" font-weight="800" fill="#c8ff3c">2</text>
+          <text x="13" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="23" font-weight="800" fill="#c8ff3c">3</text>
           <text x="13" y="61" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.6" fill="#64748b">12 months</text>
         </g>
         <g transform="translate(754, 36)">
@@ -2343,8 +2355,8 @@
         <g transform="translate(754, 196)">
           <rect width="108" height="70" rx="12" fill="#0d1122" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
           <text x="13" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="9.8" fill="#94a3b8">best streak</text>
-          <text x="13" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="23" font-weight="800" fill="#f8fafc">1</text>
-          <text x="13" y="61" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.6" fill="#64748b">day in a row</text>
+          <text x="13" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="23" font-weight="800" fill="#f8fafc">2</text>
+          <text x="13" y="61" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.6" fill="#64748b">days in a row</text>
         </g>
 
       <!-- Top Languages Card -->
@@ -2353,12 +2365,16 @@
         <text x="652" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Top languages</text>
         <text x="846" y="320" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">by code size</text>
         
-      <circle cx="688" cy="392" r="36" fill="none" stroke="#1f2940" stroke-width="10" stroke-dasharray="6 5"/>
-      <text x="688" y="392" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="18" font-weight="800" fill="#cbd5e1">0</text>
-      <text x="688" y="406" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" fill="#64748b">languages</text>
-      <text x="742" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="11" font-weight="600" fill="#cbd5e1">No code repos yet</text>
-      <text x="742" y="400" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" fill="#64748b">Auto-fills when you</text>
-      <text x="742" y="413" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" fill="#64748b">push code repositories</text>
+      <circle cx="688" cy="392" r="36" fill="none" stroke="#182036" stroke-width="11"/>
+      <circle cx="688" cy="392" r="36" fill="none" stroke="#f1e05a" stroke-width="11" stroke-dasharray="226.19 0.00" stroke-dashoffset="0.00" transform="rotate(-90 688 392)"/>
+      <text x="688" y="391" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="16" font-weight="800" fill="#f8fafc">1</text>
+      <text x="688" y="405" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748b">language</text>
+      
+          <g transform="translate(744, 360)">
+            <circle cx="4" cy="-3" r="3.4" fill="#f1e05a"/>
+            <text x="13" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans Arabic', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif" font-size="10.5" fill="#cbd5e1">JavaScript</text>
+            <text x="122" y="0" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8">100.0%</text>
+          </g>
     
       </g>
 
